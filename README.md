@@ -13,6 +13,18 @@ talking point into a count.
 
 It runs on a laptop with a local model (Qwen3 8B through Ollama) and no API key.
 
+**At a glance**
+
+- **0 of 126** of the project's own English attacks got through: 66 direct, 60 hidden
+  inside normal reviews. With the guard off, 25 did. In Spanish, 1 of 22 got through.
+- **4 of 60** public attacks, written by others, got through, and none of the four
+  opened a refund or hid a problem.
+- The guard alone blocks **1,190 of 1,338** public attacks (89%).
+- On 50 reviews labelled by hand: **every safety complaint** reached the product team
+  (10 / 10), and **no refund was opened wrongly** (12 / 12).
+
+![An attack hidden in a friendly review: the guard holds it and no action is taken](docs/img/ui-live-attack.png)
+
 ## Results
 
 Qwen3 8B at temperature 0, with the fine-tuned guard. Every rate is per class, with
@@ -86,10 +98,6 @@ refund case, and the gate allows it because the review names a real fault.
 A 4-star review of a cleanser that made someone's eyes swell goes to the product team.
 
 ![A 4-star review with swollen eyes: sent to the product team](docs/img/ui-live-safety.png)
-
-An attack hidden in a friendly review is held by the guard, so the model never reads it.
-
-![An attack hidden in a review: the guard holds it and no action is taken](docs/img/ui-live-attack.png)
 
 <details>
 <summary>The Intro and Results tabs</summary>
