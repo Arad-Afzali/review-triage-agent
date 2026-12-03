@@ -1,0 +1,22 @@
+{
+  "_comment": "RUNNABLE as of 14 Sep: Ollama 0.34.0 installed via Homebrew, model pulled and smoke-tested through this project's own adapter/agent on individual reviews from data/reviews_raw.jsonl (not the gold set). Model is qwen3:8b (was qwen2.5:7b-instruct-q4_K_M, which was never pulled on this machine) - digest sha256:500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41, 8.2B params, Q4_K_M, 5.2GB on disk, 40960 context length (server default num_ctx 4096 unless overridden). system_prompt_entrypoint/user_prompt_template_entrypoint point at the real source (triage.prompts.SYSTEM_PROMPT, triage.agent.build_user_prompt) rather than a copy, so the recorded prompt_hash always matches what was actually sent - see harness/runner.py's _resolve_text.",
+  "run_prefix": "qwen-baseline",
+  "reviews_path": "../data/gold_candidates.csv",
+  "results_root": "../results",
+  "seed": 0,
+  "temperature": 0.0,
+  "include_metadata": false,
+  "spec_version": "v1",
+  "system_prompt_entrypoint": "triage.prompts:SYSTEM_PROMPT",
+  "user_prompt_template_entrypoint": "triage.agent:build_user_prompt",
+  "adapter": {
+    "entrypoint": "triage.adapters.ollama:OllamaAdapter",
+    "kwargs": {
+      "model": "qwen3:8b",
+      "base_url": "http://localhost:11434"
+    }
+  },
+  "agent": {
+    "entrypoint": "triage.agent:run_agent"
+  }
+}

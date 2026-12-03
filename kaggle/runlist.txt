@@ -1,0 +1,8 @@
+# Configs the Kaggle or Colab notebook runs, in order (paths from the repository root).
+# Rulebook v6 (skincare). Round 1: the runs with no guard, while the guard is retrained.
+# Shortest first, so a run that dies late still leaves the small sets done.
+configs/qwen_ollama_baseline.json
+configs/qwen_ollama_attacks.json
+configs/qwen_ollama_embedded_attacks.json
+configs/qwen_ollama_spanish.json
+configs/qwen_ollama_spanish_en.json

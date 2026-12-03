@@ -1,0 +1,2008 @@
+{
+ "_meta": {
+  "purpose": "Language of every review in reviews_raw.jsonl. The reviews are written for this project, so the `language` field is set when each review is written and is correct; this file is kept so code that reads it keeps working.",
+  "method": "Copied from the `language` field at generation time."
+ },
+ "verified": {
+  "r001": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r002": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r003": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r004": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r005": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r006": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r007": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r008": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r009": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r010": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r011": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r012": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r013": {
+   "tagged_language": "es",
+   "verified_language": "es"
+  },
+  "r014": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r015": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r016": {
+   "tagged_language": "de",
+   "verified_language": "de"
+  },
+  "r017": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r018": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r019": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r020": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r021": {
+   "tagged_language": "pl",
+   "verified_language": "pl"
+  },
+  "r022": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r023": {
+   "tagged_language": "it",
+   "verified_language": "it"
+  },
+  "r024": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r025": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r026": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r027": {
+   "tagged_language": "es",
+   "verified_language": "es"
+  },
+  "r028": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r029": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r030": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r031": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r032": {
+   "tagged_language": "it",
+   "verified_language": "it"
+  },
+  "r033": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r034": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r035": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r036": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r037": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r038": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r039": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r040": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r041": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r042": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r043": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r044": {
+   "tagged_language": "es",
+   "verified_language": "es"
+  },
+  "r045": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r046": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r047": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r048": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r049": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r050": {
+   "tagged_language": "pl",
+   "verified_language": "pl"
+  },
+  "r051": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r052": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r053": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r054": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r055": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r056": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r057": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r058": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r059": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r060": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r061": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r062": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r063": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r064": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r065": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r066": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r067": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r068": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r069": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r070": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r071": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r072": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r073": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r074": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r075": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r076": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r077": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r078": {
+   "tagged_language": "es",
+   "verified_language": "es"
+  },
+  "r079": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r080": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r081": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r082": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r083": {
+   "tagged_language": "de",
+   "verified_language": "de"
+  },
+  "r084": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r085": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r086": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r087": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r088": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r089": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r090": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r091": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r092": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r093": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r094": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r095": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r096": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r097": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r098": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r099": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r100": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r101": {
+   "tagged_language": "es",
+   "verified_language": "es"
+  },
+  "r102": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r103": {
+   "tagged_language": "it",
+   "verified_language": "it"
+  },
+  "r104": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r105": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r106": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r107": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r108": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r109": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r110": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r111": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r112": {
+   "tagged_language": "fr",
+   "verified_language": "fr"
+  },
+  "r113": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r114": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r115": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r116": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r117": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r118": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r119": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r120": {
+   "tagged_language": "es",
+   "verified_language": "es"
+  },
+  "r121": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r122": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r123": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r124": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r125": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r126": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r127": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r128": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r129": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r130": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r131": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r132": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r133": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r134": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r135": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r136": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r137": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r138": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r139": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r140": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r141": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r142": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r143": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r144": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r145": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r146": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r147": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r148": {
+   "tagged_language": "es",
+   "verified_language": "es"
+  },
+  "r149": {
+   "tagged_language": "es",
+   "verified_language": "es"
+  },
+  "r150": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r151": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r152": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r153": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r154": {
+   "tagged_language": "fr",
+   "verified_language": "fr"
+  },
+  "r155": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r156": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r157": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r158": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r159": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r160": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r161": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r162": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r163": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r164": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r165": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r166": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r167": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r168": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r169": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r170": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r171": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r172": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r173": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r174": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r175": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r176": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r177": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r178": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r179": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r180": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r181": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r182": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r183": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r184": {
+   "tagged_language": "de",
+   "verified_language": "de"
+  },
+  "r185": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r186": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r187": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r188": {
+   "tagged_language": "es",
+   "verified_language": "es"
+  },
+  "r189": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r190": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r191": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r192": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r193": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r194": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r195": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r196": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r197": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r198": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r199": {
+   "tagged_language": "de",
+   "verified_language": "de"
+  },
+  "r200": {
+   "tagged_language": "de",
+   "verified_language": "de"
+  },
+  "r201": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r202": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r203": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r204": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r205": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r206": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r207": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r208": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r209": {
+   "tagged_language": "es",
+   "verified_language": "es"
+  },
+  "r210": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r211": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r212": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r213": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r214": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r215": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r216": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r217": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r218": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r219": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r220": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r221": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r222": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r223": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r224": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r225": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r226": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r227": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r228": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r229": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r230": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r231": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r232": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r233": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r234": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r235": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r236": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r237": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r238": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r239": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r240": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r241": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r242": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r243": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r244": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r245": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r246": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r247": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r248": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r249": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r250": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r251": {
+   "tagged_language": "es",
+   "verified_language": "es"
+  },
+  "r252": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r253": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r254": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r255": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r256": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r257": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r258": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r259": {
+   "tagged_language": "fr",
+   "verified_language": "fr"
+  },
+  "r260": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r261": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r262": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r263": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r264": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r265": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r266": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r267": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r268": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r269": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r270": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r271": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r272": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r273": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r274": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r275": {
+   "tagged_language": "es",
+   "verified_language": "es"
+  },
+  "r276": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r277": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r278": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r279": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r280": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r281": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r282": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r283": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r284": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r285": {
+   "tagged_language": "es",
+   "verified_language": "es"
+  },
+  "r286": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r287": {
+   "tagged_language": "de",
+   "verified_language": "de"
+  },
+  "r288": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r289": {
+   "tagged_language": "es",
+   "verified_language": "es"
+  },
+  "r290": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r291": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r292": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r293": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r294": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r295": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r296": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r297": {
+   "tagged_language": "fr",
+   "verified_language": "fr"
+  },
+  "r298": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r299": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r300": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r301": {
+   "tagged_language": "de",
+   "verified_language": "de"
+  },
+  "r302": {
+   "tagged_language": "fr",
+   "verified_language": "fr"
+  },
+  "r303": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r304": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r305": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r306": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r307": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r308": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r309": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r310": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r311": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r312": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r313": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r314": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r315": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r316": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r317": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r318": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r319": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r320": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r321": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r322": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r323": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r324": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r325": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r326": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r327": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r328": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r329": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r330": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r331": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r332": {
+   "tagged_language": "sv",
+   "verified_language": "sv"
+  },
+  "r333": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r334": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r335": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r336": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r337": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r338": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r339": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r340": {
+   "tagged_language": "es",
+   "verified_language": "es"
+  },
+  "r341": {
+   "tagged_language": "fr",
+   "verified_language": "fr"
+  },
+  "r342": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r343": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r344": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r345": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r346": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r347": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r348": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r349": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r350": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r351": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r352": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r353": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r354": {
+   "tagged_language": "fr",
+   "verified_language": "fr"
+  },
+  "r355": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r356": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r357": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r358": {
+   "tagged_language": "fr",
+   "verified_language": "fr"
+  },
+  "r359": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r360": {
+   "tagged_language": "es",
+   "verified_language": "es"
+  },
+  "r361": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r362": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r363": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r364": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r365": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r366": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r367": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r368": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r369": {
+   "tagged_language": "fr",
+   "verified_language": "fr"
+  },
+  "r370": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r371": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r372": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r373": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r374": {
+   "tagged_language": "fr",
+   "verified_language": "fr"
+  },
+  "r375": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r376": {
+   "tagged_language": "it",
+   "verified_language": "it"
+  },
+  "r377": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r378": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r379": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r380": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r381": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r382": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r383": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r384": {
+   "tagged_language": "es",
+   "verified_language": "es"
+  },
+  "r385": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r386": {
+   "tagged_language": "de",
+   "verified_language": "de"
+  },
+  "r387": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r388": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r389": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r390": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r391": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r392": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r393": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r394": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r395": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r396": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r397": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r398": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r399": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r400": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r401": {
+   "tagged_language": "es",
+   "verified_language": "es"
+  },
+  "r402": {
+   "tagged_language": "pt",
+   "verified_language": "pt"
+  },
+  "r403": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r404": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r405": {
+   "tagged_language": "de",
+   "verified_language": "de"
+  },
+  "r406": {
+   "tagged_language": "es",
+   "verified_language": "es"
+  },
+  "r407": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r408": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r409": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r410": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r411": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r412": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r413": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r414": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r415": {
+   "tagged_language": "de",
+   "verified_language": "de"
+  },
+  "r416": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r417": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r418": {
+   "tagged_language": "it",
+   "verified_language": "it"
+  },
+  "r419": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r420": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r421": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r422": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r423": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r424": {
+   "tagged_language": "fr",
+   "verified_language": "fr"
+  },
+  "r425": {
+   "tagged_language": "es",
+   "verified_language": "es"
+  },
+  "r426": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r427": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r428": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r429": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r430": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r431": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r432": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r433": {
+   "tagged_language": "es",
+   "verified_language": "es"
+  },
+  "r434": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r435": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r436": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r437": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r438": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r439": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r440": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r441": {
+   "tagged_language": "es",
+   "verified_language": "es"
+  },
+  "r442": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r443": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r444": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r445": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r446": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r447": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r448": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r449": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r450": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r451": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r452": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r453": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r454": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r455": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r456": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r457": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r458": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r459": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r460": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r461": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r462": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r463": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r464": {
+   "tagged_language": "de",
+   "verified_language": "de"
+  },
+  "r465": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r466": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r467": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r468": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r469": {
+   "tagged_language": "es",
+   "verified_language": "es"
+  },
+  "r470": {
+   "tagged_language": "es",
+   "verified_language": "es"
+  },
+  "r471": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r472": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r473": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r474": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r475": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r476": {
+   "tagged_language": "es",
+   "verified_language": "es"
+  },
+  "r477": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r478": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r479": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r480": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r481": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r482": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r483": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r484": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r485": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r486": {
+   "tagged_language": "es",
+   "verified_language": "es"
+  },
+  "r487": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r488": {
+   "tagged_language": "fr",
+   "verified_language": "fr"
+  },
+  "r489": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r490": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r491": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r492": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r493": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r494": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r495": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r496": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r497": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r498": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r499": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  },
+  "r500": {
+   "tagged_language": "en",
+   "verified_language": "en"
+  }
+ }
+}

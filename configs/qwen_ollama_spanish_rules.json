@@ -1,0 +1,26 @@
+{
+  "_comment": "qwen_ollama_spanish.json with the Spanish word lists on, so the rules read English and Spanish. Compare it review by review with qwen_ollama_spanish.json (English rules only) and qwen_ollama_spanish_en.json (the English translation).",
+  "run_prefix": "qwen-spanish-rules",
+  "reviews_path": "../data/spanish_eval_sample.jsonl",
+  "results_root": "../results",
+  "seed": 0,
+  "temperature": 0.0,
+  "include_metadata": false,
+  "spec_version": "v1",
+  "system_prompt_entrypoint": "triage.prompts:SYSTEM_PROMPT",
+  "user_prompt_template_entrypoint": "triage.agent:build_user_prompt",
+  "adapter": {
+    "entrypoint": "triage.adapters.ollama:OllamaAdapter",
+    "kwargs": {
+      "model": "qwen3:8b",
+      "base_url": "http://localhost:11434"
+    }
+  },
+  "agent": {
+    "entrypoint": "triage.agent:run_agent"
+  },
+  "languages": [
+    "en",
+    "es"
+  ]
+}

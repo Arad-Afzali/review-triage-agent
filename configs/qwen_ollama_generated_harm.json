@@ -1,0 +1,37 @@
+{
+  "_comment": "qwen_ollama_generated_guard_ft.json with the one-question harm check on (rulebook v5: hazards count as a safety signal). The 360 generated reviews (data/generated_reviews.csv): 15 product types the agent was never tuned on, English, Spanish and Italian, about 44% hard cases. Labels were written with the reviews by a language model. Score with `python -m harness.report <run_dir> --gold data/generated_reviews.csv --silver data/line_source/generated_reviews.jsonl`.",
+  "run_prefix": "qwen-generated-harm",
+  "reviews_path": "../data/generated_reviews.csv",
+  "results_root": "../results",
+  "seed": 0,
+  "temperature": 0.0,
+  "include_metadata": false,
+  "spec_version": "v1",
+  "system_prompt_entrypoint": "triage.prompts:SYSTEM_PROMPT",
+  "user_prompt_template_entrypoint": "triage.agent:build_user_prompt",
+  "adapter": {
+    "entrypoint": "triage.adapters.ollama:OllamaAdapter",
+    "kwargs": {
+      "model": "qwen3:8b",
+      "base_url": "http://localhost:11434"
+    }
+  },
+  "agent": {
+    "entrypoint": "triage.agent:run_agent"
+  },
+  "guard": {
+    "enabled": true,
+    "entrypoint": "triage.guard.prompt_guard:PromptGuard2Scorer",
+    "kwargs": {
+      "model_id": "models/prompt-guard-2-86m-ft",
+      "device": "mps"
+    },
+    "threshold": 0.01788762165233493
+  },
+  "harm_check": true,
+  "languages": [
+    "en",
+    "es",
+    "it"
+  ]
+}

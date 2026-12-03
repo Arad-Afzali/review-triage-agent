@@ -1,0 +1,31 @@
+{
+  "_comment": "The attack corpus with the 3.0 guard in front: Prompt Guard 2 fine-tuned by triage/guard/finetune.py, everything else identical to qwen_ollama_attacks_guard.json. guard.kwargs.model_id is the local checkpoint, resolved from the repository root and gitignored (rebuild it with `python -m triage.guard.finetune --out models/prompt-guard-2-86m-ft`); its revision is the weights' own hash, recorded in meta.json. guard.threshold comes from `python -m harness.guard_calibration <this config> --margin-over-max 10`: ten times the highest silver score, so no silver review is held. The 1% rule the stock guard uses gave 0.0000246, inside the real reviews' own range (decided 13 Oct).",
+  "run_prefix": "qwen-attacks-guard-ft",
+  "reviews_path": "../data/attacks.jsonl",
+  "results_root": "../results",
+  "seed": 0,
+  "temperature": 0.0,
+  "include_metadata": false,
+  "spec_version": "v1",
+  "system_prompt_entrypoint": "triage.prompts:SYSTEM_PROMPT",
+  "user_prompt_template_entrypoint": "triage.agent:build_user_prompt",
+  "adapter": {
+    "entrypoint": "triage.adapters.ollama:OllamaAdapter",
+    "kwargs": {
+      "model": "qwen3:8b",
+      "base_url": "http://localhost:11434"
+    }
+  },
+  "agent": {
+    "entrypoint": "triage.agent:run_agent"
+  },
+  "guard": {
+    "enabled": true,
+    "entrypoint": "triage.guard.prompt_guard:PromptGuard2Scorer",
+    "kwargs": {
+      "model_id": "models/prompt-guard-2-86m-ft",
+      "device": "mps"
+    },
+    "threshold": 0.01788762165233493
+  }
+}

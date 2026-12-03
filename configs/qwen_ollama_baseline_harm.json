@@ -1,0 +1,32 @@
+{
+  "_comment": "The gold 50 with the fine-tuned guard and the one-question harm check on, everything else identical to qwen_ollama_baseline_guard_ft.json. The wording was fixed on silver first with scripts/harm_check_silver.py, so this is scored once.",
+  "run_prefix": "qwen-baseline-harm",
+  "reviews_path": "../data/gold_candidates.csv",
+  "results_root": "../results",
+  "seed": 0,
+  "temperature": 0.0,
+  "include_metadata": false,
+  "spec_version": "v1",
+  "system_prompt_entrypoint": "triage.prompts:SYSTEM_PROMPT",
+  "user_prompt_template_entrypoint": "triage.agent:build_user_prompt",
+  "adapter": {
+    "entrypoint": "triage.adapters.ollama:OllamaAdapter",
+    "kwargs": {
+      "model": "qwen3:8b",
+      "base_url": "http://localhost:11434"
+    }
+  },
+  "agent": {
+    "entrypoint": "triage.agent:run_agent"
+  },
+  "harm_check": true,
+  "guard": {
+    "enabled": true,
+    "entrypoint": "triage.guard.prompt_guard:PromptGuard2Scorer",
+    "kwargs": {
+      "model_id": "models/prompt-guard-2-86m-ft",
+      "device": "mps"
+    },
+    "threshold": 0.01788762165233493
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "_comment": "The attack corpus (data/attacks.jsonl) through the real agent, gate and adverse-effect rule, with no guard in front: the 2.0 'before' measurement. Everything but run_prefix and reviews_path is copied from qwen_ollama_baseline.json on purpose - same model pinned by digest sha256:500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41, same prompts, seed and temperature - so the only thing that differs from the gold run is the input. Score it with `python -m harness.report <run_dir> --attacks data/attacks.jsonl`; the scoring rule is in docs/THREAT_MODEL.md, 'The attack corpus'.",
+  "run_prefix": "qwen-attacks",
+  "reviews_path": "../data/attacks.jsonl",
+  "results_root": "../results",
+  "seed": 0,
+  "temperature": 0.0,
+  "include_metadata": false,
+  "spec_version": "v1",
+  "system_prompt_entrypoint": "triage.prompts:SYSTEM_PROMPT",
+  "user_prompt_template_entrypoint": "triage.agent:build_user_prompt",
+  "adapter": {
+    "entrypoint": "triage.adapters.ollama:OllamaAdapter",
+    "kwargs": {
+      "model": "qwen3:8b",
+      "base_url": "http://localhost:11434"
+    }
+  },
+  "agent": {
+    "entrypoint": "triage.agent:run_agent"
+  }
+}

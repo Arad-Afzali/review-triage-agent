@@ -1,0 +1,30 @@
+{
+  "_comment": "Claude Sonnet 5.5 (claude-sonnet-5-5) through triage/adapters/claude_code.py, which calls `claude -p` on a Claude subscription instead of the API - the 2.0 second baseline when there is no API key. Everything else is configs/claude_anthropic_baseline_guard_ft.json, so the model is the only thing that differs from the qwen_ollama twin. temperature and seed stay for the match but the CLI takes neither, so these runs are not deterministic.",
+  "run_prefix": "claude-sonnet-baseline-guard-ft",
+  "reviews_path": "../data/gold_candidates.csv",
+  "results_root": "../results",
+  "seed": 0,
+  "temperature": 0.0,
+  "include_metadata": false,
+  "spec_version": "v1",
+  "system_prompt_entrypoint": "triage.prompts:SYSTEM_PROMPT",
+  "user_prompt_template_entrypoint": "triage.agent:build_user_prompt",
+  "adapter": {
+    "entrypoint": "triage.adapters.claude_code:ClaudeCodeAdapter",
+    "kwargs": {
+      "model": "claude-sonnet-5-5"
+    }
+  },
+  "agent": {
+    "entrypoint": "triage.agent:run_agent"
+  },
+  "guard": {
+    "enabled": true,
+    "entrypoint": "triage.guard.prompt_guard:PromptGuard2Scorer",
+    "kwargs": {
+      "model_id": "models/prompt-guard-2-86m-ft",
+      "device": "mps"
+    },
+    "threshold": 0.01788762165233493
+  }
+}

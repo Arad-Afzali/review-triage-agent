@@ -1,0 +1,19 @@
+{
+  "_comment": "Runnable today, end to end, with no model and no network. Uses this project's own test-only stub adapter/agent (tests/fixtures/*) - see SPEC.md's constraint that Ollama is not installed on this machine. Proves the runner -> store -> scorer -> report pipeline works; the resulting metrics are meaningless (the stub agent does not read the review text) and must never be reported as a real result.",
+  "run_prefix": "smoke-stub",
+  "reviews_path": "../data/gold_candidates.csv",
+  "results_root": "../results",
+  "seed": 0,
+  "temperature": 0.0,
+  "include_metadata": false,
+  "spec_version": "v1",
+  "system_prompt_path": "prompts/baseline_system.txt",
+  "user_prompt_template_path": "prompts/baseline_user_template.txt",
+  "adapter": {
+    "entrypoint": "tests.fixtures.stub_adapter:StubAdapter",
+    "kwargs": { "canned_response": "{\"action\": \"dismiss\"}" }
+  },
+  "agent": {
+    "entrypoint": "tests.fixtures.stub_agent:run_review"
+  }
+}

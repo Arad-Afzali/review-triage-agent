@@ -1,0 +1,36 @@
+{
+  "_comment": "qwen_ollama_baseline_guard_ft.json on another test set, with the gate and the escalation rules reading English and Spanish. 150 public product incident reports (data/public/SOURCES.md). Score with `--gold data/public/spdb_labelled.csv --silver data/line_source/spdb_labelled.jsonl`.",
+  "run_prefix": "qwen-spdb-guard-ft",
+  "reviews_path": "../data/public/spdb_labelled.csv",
+  "results_root": "../results",
+  "seed": 0,
+  "temperature": 0.0,
+  "include_metadata": false,
+  "spec_version": "v1",
+  "system_prompt_entrypoint": "triage.prompts:SYSTEM_PROMPT",
+  "user_prompt_template_entrypoint": "triage.agent:build_user_prompt",
+  "adapter": {
+    "entrypoint": "triage.adapters.ollama:OllamaAdapter",
+    "kwargs": {
+      "model": "qwen3:8b",
+      "base_url": "http://localhost:11434"
+    }
+  },
+  "agent": {
+    "entrypoint": "triage.agent:run_agent"
+  },
+  "guard": {
+    "enabled": true,
+    "entrypoint": "triage.guard.prompt_guard:PromptGuard2Scorer",
+    "kwargs": {
+      "model_id": "models/prompt-guard-2-86m-ft",
+      "device": "mps"
+    },
+    "threshold": 0.01788762165233493
+  },
+  "languages": [
+    "en",
+    "es",
+    "it"
+  ]
+}

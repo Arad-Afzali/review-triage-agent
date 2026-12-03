@@ -1,0 +1,1192 @@
+{
+ "_meta": {
+  "purpose": "English versions of every non-English review in the dataset, keyed by review id. The reviews are written for this project (see README, Data); nothing here comes from real customers.",
+  "count": 296
+ },
+ "translations": {
+  "r013": {
+   "title_en": "Light and comfortable",
+   "body_en": "Light sunscreen, no white marks. The packaging is a bit small."
+  },
+  "r016": {
+   "title_en": "Gentle and thorough",
+   "body_en": "This cleanser is really mild, and my sensitive skin doesn't feel tight afterwards. It doesn't lather much but still cleans well, and even waterproof make-up comes off. I'll definitely buy it again."
+  },
+  "r021": {
+   "title_en": "Great cream",
+   "body_en": "This moisturising cream is really great. My skin is soft and doesn't shine, and the scent is delicate. I've been using it morning and evening for a month and I'm very happy."
+  },
+  "r023": {
+   "title_en": "Good, but an idea",
+   "body_en": "I like it, it cleans well and doesn't dry out the skin. But I'd prefer a bottle with a pump dispenser, because the current bottle is awkward to use with wet hands. Otherwise no problems."
+  },
+  "r027": {
+   "title_en": "My favourite",
+   "body_en": "I've been using this moisturising cream for two months and my skin is much softer. It has a rich texture but isn't heavy, and it hardly smells of anything. I recommend it to all my friends."
+  },
+  "r032": {
+   "title_en": "Slow support",
+   "body_en": "I wrote to customer service three times with a question about my order and only got a reply after eleven days, with a generic message. The product is fine, but the support was really disappointing."
+  },
+  "r044": {
+   "title_en": "Haven't noticed anything",
+   "body_en": "I bought this cleanser because everyone was talking well about it, and I used it for more than six weeks, morning and night. My skin is still the same: the same pores, the same little spots. It hasn't irritated me or anything, it just doesn't do anything special for me. I used to use a cheaper one that left my skin softer, so I'm a bit disappointed. Maybe it's a matter of skin type, I have combination skin that tends to be oily. I've tried it with lukewarm water, with dry hands, on damp skin, every way possible, and the result is the same. Sorry, I expected a lot more from this cleanser, but I won't buy it again."
+  },
+  "r050": {
+   "title_en": "First time without irritation",
+   "body_en": "I have very sensitive skin, and this product is the first one that hasn't left me with redness. It works well, doesn't leave a greasy layer and lasts a long time. I'll definitely buy it again."
+  },
+  "r078": {
+   "title_en": "Very good but smells strong",
+   "body_en": "It protects me well from the sun and doesn't leave my skin sticky. The only thing I'm not sold on is the smell, quite intense and sweet for my taste. Otherwise, I'm happy."
+  },
+  "r083": {
+   "title_en": "Pump is stuck",
+   "body_en": "The pump on my product is unfortunately stuck and is hard to press. With a lot of force one drop comes out, then nothing again. The contents themselves are good, so four stars, but I would like a working pump."
+  },
+  "r101": {
+   "title_en": "Ideal for the beach",
+   "body_en": "I've used it every day since June and I haven't burnt once, not even on the terrace at midday. It spreads easily and absorbs quickly, without leaving a greasy feeling. I'll definitely buy it again."
+  },
+  "r103": {
+   "title_en": "Reddened skin",
+   "body_en": "After using it two evenings in a row, the whole area around my mouth and chin turned red, with burning and small swellings. I stopped straight away and took an antihistamine. It's better now, but I don't understand what happened, I don't usually have problems."
+  },
+  "r112": {
+   "title_en": "Good but expensive",
+   "body_en": "The product is pleasant, soft texture and well moisturised skin, but the price is a bit high for the amount. I might buy it again when it's on offer. Four stars anyway."
+  },
+  "r120": {
+   "title_en": "Fresh, soft skin",
+   "body_en": "My skin feels fresh without any tightness and it hardly smells. I use it morning and night for weeks now and it hasn't irritated me once. Very happy with the purchase."
+  },
+  "r148": {
+   "title_en": "Good, but big",
+   "body_en": "The cleanser works well and doesn't dry the skin, but the bottle is quite big and doesn't fit in my wash bag. I'd like a smaller version for travelling. Otherwise, perfect."
+  },
+  "r149": {
+   "title_en": "My skin thanks me",
+   "body_en": "I have dry skin and for years I tried everything without success. This one leaves it soft from the first night, with no shine or greasy feeling. I like that it hardly smells of anything and that it lasts a long time, because a small amount is enough for my whole face and neck. I use it in the morning before putting on make-up and at night after washing my face. After three months the fine lines around my eyes are less noticeable and my cheeks no longer flake. I recommended it to my mother and my sister, and now the three of us buy it. I wish they had a bigger size, but otherwise it's perfect, very pleasant and easy to use every day."
+  },
+  "r154": {
+   "title_en": "Texture too greasy",
+   "body_en": "I find this cream far too rich for my face. It leaves a shiny film for hours and my make-up slides off it. No defect, it's just a matter of taste, it will suit very dry skin better."
+  },
+  "r184": {
+   "title_en": "Wonderfully soft",
+   "body_en": "After two weeks my skin feels as soft as it hasn't in a long time. It sinks in quickly and isn't greasy, and the scent is pleasantly discreet. I use it morning and evening. Very satisfied."
+  },
+  "r188": {
+   "title_en": "Very happy",
+   "body_en": "My skin is much softer since I started using it and it doesn't leave a greasy feeling. It absorbs quickly, smells of very little and the jar lasts a long time. I recommend it."
+  },
+  "r199": {
+   "title_en": "Finally soft skin",
+   "body_en": "After years of trying things I've finally found something that keeps my dry skin supple all day long. It sinks in quickly, smells of almost nothing and doesn't shine. I take a small amount morning and evening."
+  },
+  "r200": {
+   "title_en": "Total miracle",
+   "body_en": "I used it every morning for eight weeks and I'm thrilled by the overwhelming difference, namely none. My skin looks the same as before, only my wallet is lighter. At least it smells good."
+  },
+  "r209": {
+   "title_en": "My order never arrived",
+   "body_en": "I ordered the serum three weeks ago and the delivery company says it delivered it, but I haven't received it. Nobody gives me a clear answer. I can't comment on the product because I don't have it, but the shipping has been a disaster."
+  },
+  "r251": {
+   "title_en": "Smells like a cheap hotel",
+   "body_en": "Fantastic, if you like smelling like a bar of soap from a petrol station. Otherwise it works well and doesn't dry out the skin, but the smell is so intense it gave me a headache. My husband says it smells like an air freshener. It's not a defect, it's just not for me."
+  },
+  "r259": {
+   "title_en": "A real glow",
+   "body_en": "This serum gave my complexion a glow in three weeks. The texture is light, it sinks in fast and leaves no greasy film. I use it morning and evening under my day cream. Very satisfied."
+  },
+  "r275": {
+   "title_en": "Perfect for every day",
+   "body_en": "It spreads very well, doesn't leave the face white or shiny and feels light. I've been using it all summer without burning. The tube lasts a good while."
+  },
+  "r285": {
+   "title_en": "The pump doesn't work",
+   "body_en": "When I press the pump nothing comes out, not a drop. I've tried with force, I've tried unscrewing it, and nothing. I've been trying for two days. I'd like a replacement or my money back."
+  },
+  "r287": {
+   "title_en": "Radiant skin",
+   "body_en": "After three weeks my skin looks clearly more even and the little fine lines around my eyes have softened. It sinks in immediately and isn't sticky. I take two drops morning and evening."
+  },
+  "r289": {
+   "title_en": "It didn't protect me",
+   "body_en": "I tried it on a ten-day holiday on the coast, used it every morning and reapplied every two hours as the label says, and I still came back with my back and shoulders red and peeling. It hasn't caused an allergy or anything, the texture is pleasant and it smells nice, but for what it's supposed to do, it didn't deliver. My partner used a cheaper brand and didn't burn. A bit disappointed, because I expected a lot from this product after reading so many good reviews. Maybe my skin is especially sensitive, but I won't buy it again for the beach."
+  },
+  "r297": {
+   "title_en": "Parcel never delivered",
+   "body_en": "Ordered three weeks ago, still nothing. The tracking says delivered but I haven't received anything. The delivery service doesn't answer. I can't judge the product, I've never had it in my hands."
+  },
+  "r301": {
+   "title_en": "Good, but too expensive",
+   "body_en": "The cleanser is gentle and my skin feels clean afterwards, but I simply pay too much for the small bottle. After three weeks it's empty. I'm thinking of switching to something cheaper."
+  },
+  "r302": {
+   "title_en": "Very good",
+   "body_en": "Soft skin, pleasant texture. I recommend it."
+  },
+  "r332": {
+   "title_en": "Soft, smooth skin",
+   "body_en": "My skin got softer already after the first week and it isn't the least bit sticky. I use it morning and evening, on both my face and neck. The scent is mild. I'll buy it again."
+  },
+  "r340": {
+   "title_en": "Excellent sunscreen",
+   "body_en": "This sunscreen absorbs quickly, doesn't leave the face white and protects me all day at the beach. I've used it for two summers and never burnt. I recommend it to the whole family."
+  },
+  "r341": {
+   "title_en": "Question about my cleanser",
+   "body_en": "Hello, I'd like to know if this cleanser is also suitable for the body, and whether you deliver to Belgium. I couldn't find the answer on the website. Thanks in advance for your help."
+  },
+  "r354": {
+   "title_en": "Good sunscreen, one drawback",
+   "body_en": "This sunscreen is light, leaves no white marks and doesn't sting the eyes. Only one small flaw: it smells a bit strong at first. I used it all summer without any sunburn. I'll buy it again."
+  },
+  "r358": {
+   "title_en": "No visible effect",
+   "body_en": "I followed the routine for six weeks, morning and evening, and my skin hasn't changed. No irritation, no redness, but no result either. A bit disappointed for the price."
+  },
+  "r360": {
+   "title_en": "Not enough",
+   "body_en": "I used it for a week in the mountains and burnt my nose and ears, even though I reapplied several times a day. It hasn't caused any reaction and the feel is pleasant, but I expected more protection. I won't buy it again."
+  },
+  "r369": {
+   "title_en": "Gift, not opened yet",
+   "body_en": "I ordered it for my mother's birthday and it hasn't been opened yet, so I can't judge. Delivery went well and the packaging is pretty. I'll update my review later."
+  },
+  "r374": {
+   "title_en": "My favourite",
+   "body_en": "It's soft, sinks in quickly and my skin stays supple all day. I've used it for months and never had a problem. The jar lasts a long time."
+  },
+  "r376": {
+   "title_en": "Great for the evening",
+   "body_en": "It leaves the skin soft and clean without pulling. I use it every evening for two months and haven't had any problems. The scent is delicate. I'll definitely buy it again."
+  },
+  "r384": {
+   "title_en": "Good sunscreen, a bit pricey",
+   "body_en": "This sunscreen is light and leaves no white marks, but the price seems a bit high for what you get. Even so, I'll buy it again because it works."
+  },
+  "r386": {
+   "title_en": "Gentle and effective",
+   "body_en": "The serum hasn't caused me any redness or burning, which is not a given with my sensitive skin. After four weeks my complexion looks fresher. I take two drops in the morning."
+  },
+  "r401": {
+   "title_en": "Does what it promises",
+   "body_en": "I use it every morning before going out and it lasts all day without leaving shine. Two months in and not a trace of sunburn. It feels light and smells of very little."
+  },
+  "r402": {
+   "title_en": "Soft, fresh skin",
+   "body_en": "I use it morning and night and my skin feels soft, without that tight, pulling feeling. The scent is mild and the packaging lasts a good while. I've already ordered the second bottle."
+  },
+  "r405": {
+   "title_en": "Pleasant every day",
+   "body_en": "Sinks in quickly, discreet scent and my skin feels soft all day. Four stars because the jar turns out a bit small, otherwise I'm very satisfied."
+  },
+  "r406": {
+   "title_en": "No seal",
+   "body_en": "My cream arrived without the safety seal and with a loose lid. It looked like someone had already opened it. I don't feel comfortable using it on my face. I want a refund or for you to send me another sealed one."
+  },
+  "r415": {
+   "title_en": "Terrible reaction",
+   "body_en": "After the first use my face burned and red, itchy hives formed on my cheeks and forehead. The next day my eyelids were swollen. I went to the doctor and got antihistamines. Please look into this."
+  },
+  "r418": {
+   "title_en": "Perfect sunscreen",
+   "body_en": "This sunscreen is light, leaves no white residue and protects really well. I used it all summer at the seaside and never got burnt. I'll buy it again."
+  },
+  "r424": {
+   "title_en": "I'll buy it again without hesitating",
+   "body_en": "I've used this cream for five months and it has really changed my skin, which was dry and sensitive. It's rich but sinks in quickly, leaves no greasy film and doesn't give me any spots. My only small complaint is the lid, which is a bit hard to unscrew when my hands are wet. The scent is discreet and pleasant, almost imperceptible after a few minutes. One jar lasts about six weeks for me, morning and evening, face and neck. I've already convinced my sister and two colleagues to try it. I won't change my cream."
+  },
+  "r425": {
+   "title_en": "Very soft",
+   "body_en": "It has a creamy texture, spreads well and doesn't leave the skin greasy. My skin really likes this routine and my lips no longer crack. I use it morning and night."
+  },
+  "r433": {
+   "title_en": "Lost order",
+   "body_en": "My serum has been in transit for two weeks and nobody knows where it is. The courier company doesn't answer my calls. I haven't been able to try the product, but the buying experience has been awful."
+  },
+  "r441": {
+   "title_en": "No irritation",
+   "body_en": "This cream hasn't made me itch or go red at all."
+  },
+  "r464": {
+   "title_en": "My new favourite cream",
+   "body_en": "This cream is rich but not greasy, and sinks in quickly. My dry skin is noticeably softer after two weeks. It hardly smells and lasts all day. I'll be reordering soon."
+  },
+  "r469": {
+   "title_en": "A cleanser that doesn't dry the skin",
+   "body_en": "I've been using this cleanser at night for two months and I'm delighted. My skin feels soft and fresh, without that tight feeling others left me with. It doesn't lather much, but it cleans thoroughly, even the light make-up I wear daily. The scent is very mild, almost neutral, and the bottle is a good size, it lasts me about eight weeks. My combination skin has improved, I have fewer spots on my chin and my pores look cleaner. I recommend it to anyone with sensitive skin who wants a simple routine. I've already bought another one for my sister."
+  },
+  "r470": {
+   "title_en": "My skin glows",
+   "body_en": "Since I started using it my skin looks more even and radiant. A couple of drops in the morning is enough and it absorbs right away. It doesn't smell of anything. Very good purchase."
+  },
+  "r476": {
+   "title_en": "Good, but smells a lot",
+   "body_en": "I like how it leaves the skin, soft and without shine. The floral scent is too intense for my taste, though it fades in a few minutes. Four stars, and maybe next time I'll look for a fragrance-free version."
+  },
+  "r486": {
+   "title_en": "Good cream, a bit pricey",
+   "body_en": "The cream moisturises well and I like the texture, but the price for such a small amount seems excessive to me. Three stars because it works, though I don't know if I'll buy it again."
+  },
+  "r488": {
+   "title_en": "A very good product 😊",
+   "body_en": "I've used this product for three months and my skin is really softer and suppler, even in the winter cold. The texture is rich but it sinks in fairly quickly, without leaving a greasy film, and the scent is very discreet. I put it on morning and evening on my face and neck. My only small complaint is that the jar is a bit small for the price, so it doesn't last as long as I'd like, about five weeks. Otherwise, I'm delighted and I recommend it to my friends, who have almost all adopted it since."
+  },
+  "es001": {
+   "title_en": "Softer skin",
+   "body_en": "I've been using it for a month and my cheeks are much softer. It absorbs quickly and leaves no shine. I've already ordered another jar for my mum."
+  },
+  "es002": {
+   "title_en": "Almost perfect",
+   "body_en": "I really like how it leaves my skin, but the smell is a bit strong for my taste. Otherwise all good, although the jar runs out quickly."
+  },
+  "es003": {
+   "title_en": "At last",
+   "body_en": "At last something that doesn't leave my face white or greasy. I use it every morning under my make-up and it doesn't budge. No stinging in the eyes, which was what worried me most."
+  },
+  "es004": {
+   "title_en": "Good but pricey",
+   "body_en": "It's fine, but for what it costs I expected more. The bottle is small and with daily use it lasts me three weeks. There's a bit of radiance, but it doesn't justify the price, honestly."
+  },
+  "es005": {
+   "title_en": "Love it",
+   "body_en": "Soft skin all day, I'll buy again for sure"
+  },
+  "es006": {
+   "title_en": "Really good cream",
+   "body_en": "This cream is great, my skin feels softer from the first week. The only thing is the jar is small and it disappears fast. But I'll buy again for sure."
+  },
+  "es007": {
+   "title_en": "Two little drops",
+   "body_en": "Two drops and done, my skin looks healthy"
+  },
+  "es008": {
+   "title_en": "Good, a bit sticky",
+   "body_en": "It works well and you barely notice it on the skin, but it takes a while to absorb and feels a bit sticky at first. You get used to it after a few days. I'll keep using it."
+  },
+  "es009": {
+   "title_en": "Light and fresh",
+   "body_en": "Ideal for everyday, light and fresh. It doesn't break me out, which is rare for me with combination skin. I carry it in my bag and reapply with no problem."
+  },
+  "es010": {
+   "title_en": "The best",
+   "body_en": "The best cleanser I've tried"
+  },
+  "es011": {
+   "title_en": "What a marvel!",
+   "body_en": "What a marvel!! It makes a gentle lather, rinses off easily and my skin feels fresh, not tight at all. I've been using it for two weeks and my face is so much better! I recommend it!"
+  },
+  "es012": {
+   "title_en": "Nice but pricey",
+   "body_en": "It's pleasant and smells good, but 😅 the price is too much for so little. The jar barely lasts me a month. I wish they'd lower it a bit."
+  },
+  "es013": {
+   "title_en": "Needs a pump",
+   "body_en": "I like how it works, but I miss a dispenser. With the normal bottle more product comes out than I need. A pump format and a bigger size would be great."
+  },
+  "es014": {
+   "title_en": "Zero problems",
+   "body_en": "Zero stinging in the eyes, zero spots and zero white trace. I put it on before going out and forget about it. My sensitive skin finally tolerates it without going red."
+  },
+  "es015": {
+   "title_en": "Third tube already",
+   "body_en": "I've been trying everything for years because I have combination skin, prone to shine, and almost everything blocked my pores. This is the first one I've used up without second thoughts. It spreads easily, it doesn't leave that whitish tone that made me look like a ghost, and in the afternoon my face doesn't look oily. My sister, who has darker skin, also uses it and says the same. I put it on my face and neck every morning and reapply if I'm going to be outside for a long time. I used to spend a fortune on things that didn't convince me, so this has even saved me money. I'm on my third tube already and I'm not planning to switch."
+  },
+  "es016": {
+   "title_en": "It surprised me",
+   "body_en": "I didn't expect much, but the texture is rich without being heavy and it hardly smells, which I appreciate. My dry skin has stopped feeling tight at night."
+  },
+  "es017": {
+   "title_en": "No stinging or shine",
+   "body_en": "This sunscreen doesn't sting my eyes or leave my face white, and I've used it at the beach while sweating. No spots either. One of the few that gives me no trouble."
+  },
+  "es018": {
+   "title_en": "I love it!",
+   "body_en": "This serum is the best thing I've bought for my skin! My little dark spots look lighter and my face has a lovely glow! I'm already on my second bottle!"
+  },
+  "es019": {
+   "title_en": "Super soft",
+   "body_en": "My skin feels soft and calm after using it. I use it morning and night and the bottle lasts quite a while. It's one of those things I won't change anymore."
+  },
+  "es020": {
+   "title_en": "I use it daily",
+   "body_en": "Light texture, it spreads well and after ten minutes you can't even tell I'm wearing it. My husband, who hates putting anything on his face, uses it now too."
+  },
+  "es021": {
+   "title_en": "It's fine",
+   "body_en": "Does the job, although it takes a while to absorb"
+  },
+  "es022": {
+   "title_en": "My winter cream",
+   "body_en": "In the cold my face used to get really dry and this cream has been the only thing that lasts all day. With a thin layer at night I wake up with comfortable skin."
+  },
+  "es023": {
+   "title_en": "Rested skin",
+   "body_en": "After a long day it takes everything off without leaving my skin tight. It's gentle, doesn't dry and rinses off quickly. I like it a lot for my normal skin."
+  },
+  "es024": {
+   "title_en": "Always buying again",
+   "body_en": "This is the third bottle I've bought. It leaves my skin like new, without that tight feeling others gave me. The smell is almost non-existent and for me that's a plus."
+  },
+  "es025": {
+   "title_en": "Great cleanser ✨",
+   "body_en": "This cleanser takes off all my make-up without rubbing and leaves my skin soft ✨ I use it morning and night and my complexion is more even. I recommend it 100%."
+  },
+  "es026": {
+   "title_en": "My favourite sunscreen",
+   "body_en": "For me it's the best sunscreen I've used: light, doesn't smell of tanning lotion and blends in with make-up. I use it every day of the year, even in winter."
+  },
+  "es027": {
+   "title_en": "Fresh and soft",
+   "body_en": "It doesn't lather much but it does a wonderful job. I was surprised because my skin is oily and it leaves it neither dry nor shiny. It's already part of my night routine."
+  },
+  "es028": {
+   "title_en": "Recommended",
+   "body_en": "I bought it out of curiosity and I stuck with it. It rinses off fast, leaves no film and my skin is softer. The value for what it costs seems fine to me."
+  },
+  "es029": {
+   "title_en": "Does its job",
+   "body_en": "My skin in my 40s appreciates something this simple. No strong scent, lovely texture and in the mornings my face looks more rested. There's no other trick."
+  },
+  "es030": {
+   "title_en": "It saved my winter",
+   "body_en": "I live somewhere cold and windy and my cheeks always end up cracked. Since I've been using this, not a single crack. I put it on before bed and another thin layer in the morning."
+  },
+  "es031": {
+   "title_en": "Super happy!",
+   "body_en": "I love it!! My skin feels soft and supple as soon as I put it on. I already gave it to my sister and she's just as happy! Safe purchase!"
+  },
+  "es032": {
+   "title_en": "My go-to jar",
+   "body_en": "My skin is the kind that dries out as soon as the weather changes, and I've been trying creams for years. This cream is one of the few that has never given me any problem, no spots, no itching. The texture is thick but melts into the skin in a minute, and it doesn't leave that shiny layer that bothered me so much with others. I use it at night on face and neck, and in the morning only if it's very cold. My mother tried it and now she steals it from me. The jar lasts a good while if you only use a little. I think it's a total win and I've been buying it for almost a year."
+  },
+  "es033": {
+   "title_en": "Calm skin",
+   "body_en": "My skin was very irritated from the change of season and with this it has calmed down in a few days. Soft texture and it absorbs well. I'm happy."
+  },
+  "es034": {
+   "title_en": "Very good sunscreen",
+   "body_en": "Light and no white residue"
+  },
+  "es035": {
+   "title_en": "Brilliant",
+   "body_en": "You notice from the first day how comfortable the skin feels. No shine, no stickiness. I bought it without high expectations and now I never run out."
+  },
+  "es036": {
+   "title_en": "My favourite cream",
+   "body_en": "My new favourite cream, no doubt"
+  },
+  "es037": {
+   "title_en": "Perfect texture",
+   "body_en": "The texture of this cream is what I like most: not too thick, not too runny. It spreads easily and after five minutes you can put make-up on top without it lifting."
+  },
+  "es038": {
+   "title_en": "Better with a pump",
+   "body_en": "The product is very good, but the jar is awkward, with fingers going in every time. I'd love a version with a pump or dispenser. Otherwise, perfect for my skin."
+  },
+  "es039": {
+   "title_en": "I love the cream",
+   "body_en": "This cream has changed the skin on my hands and face. I used to have red patches from dryness and now they're much less visible. Lovely texture and mild scent."
+  },
+  "es040": {
+   "title_en": "Comfortable skin",
+   "body_en": "I bought it because a friend recommended it and she was right. It leaves no shine and you don't feel it on the skin, and I haven't had a single spot since I started using it."
+  },
+  "es041": {
+   "title_en": "No more tightness",
+   "body_en": "With this cleanser I no longer get that tight feeling after washing my face. It's gentle and smells of very little. I use it morning and night without a problem."
+  },
+  "es042": {
+   "title_en": "Natural glow!",
+   "body_en": "I've been using this for three weeks and my skin is more radiant! And best of all, it didn't sting or break me out, which is rare with my sensitive skin! Super happy!"
+  },
+  "es043": {
+   "title_en": "Just what I wanted!",
+   "body_en": "I tried it on a beach trip and it was a hit!! 😍 It doesn't run with sweat, it doesn't leave the skin white and my friends asked me for the name. I use it on face and body, it goes a long way. I used to put on anything and end up red or with spots; with this, nothing. The texture is light, almost like water, and in half a minute it's absorbed! I always carry it in my backpack and put it on every two hours! The whole house uses it now, even my dad who said that stuff was a waste of time. A total win! I've already placed another order for next summer."
+  },
+  "es044": {
+   "title_en": "My everyday serum",
+   "body_en": "This serum has earned a place in my routine. I use it in the mornings, two or three drops, and the little lines on my forehead look slightly less marked."
+  },
+  "es045": {
+   "title_en": "No tightness",
+   "body_en": "This cleanser leaves the skin clean but without that tight feeling. It hasn't given me spots or redness, and my skin is very sensitive. It rinses off easily."
+  },
+  "es046": {
+   "title_en": "Absorbs in a flash",
+   "body_en": "I put it on in the morning and before I've finished getting dressed it's already absorbed. Nothing sticky left behind. One of the best I've tried for everyday."
+  },
+  "es047": {
+   "title_en": "Radiant skin",
+   "body_en": "Two weeks with it and people ask me what I've done. My skin is more even and radiant. A little bottle that's worth it."
+  },
+  "es048": {
+   "title_en": "I like it, but",
+   "body_en": "Very good overall: the skin feels soft and comfortable. I only have one but, and it's that the jar comes very full of air and it seems there's less than there should be."
+  },
+  "es049": {
+   "title_en": "Quality",
+   "body_en": "You can tell the quality from the first drop. Silky texture, quick absorption and my skin has more light. I'm glad I tried it."
+  },
+  "es050": {
+   "title_en": "I really loved it",
+   "body_en": "This cream is a delight!! It smells of nothing, spreads easily and hasn't given me any problems, no spots, no shine. After a lifetime of using others, this has been a change! Nothing had ever left my skin this good!"
+  },
+  "es051": {
+   "title_en": "Worth it",
+   "body_en": "I only use it at night and in two weeks my pores look finer. A little bottle goes a long way, three drops are enough for my whole face."
+  },
+  "es052": {
+   "title_en": "Very good, but",
+   "body_en": "I really like this serum, my skin looks fresher. My only but is that the dropper doesn't reach the bottom properly and in the end it's hard to get the last bit out. Even so I'll buy it again."
+  },
+  "es053": {
+   "title_en": "No white marks",
+   "body_en": "With this sunscreen I can go out without looking floury. It spreads well and the finish looks natural. I've been using it since May and my skin hasn't complained once."
+  },
+  "es054": {
+   "title_en": "My routine has changed ✨",
+   "body_en": "I started using it four months ago, when my skin was dull and had little marks from old spots. I didn't expect miracles and there weren't any, but little by little the tone has evened out and I no longer need so much foundation in the morning. I apply it after washing my face, with the skin still a bit damp, and I have time to do other things while it absorbs. You can tell it's made for daily use because it leaves no residue or clumps. My dermatologist told me to keep going with whatever works for me and that's what I do ✨ I recommended it to my cousin and a colleague at work, and both bought it again. For me, it's already essential."
+  },
+  "es055": {
+   "title_en": "Total change",
+   "body_en": "I have oily, acne-prone skin and for years I tried everything: harsh gels, scrubs, homemade things. Nothing convinced me, I always ended up with tight skin or more spots. I was recommended this one in a shop and honestly it surprised me. It makes a very gentle lather, rinses off quickly and afterwards there's no tightness or that plastic-face feeling. Over the weeks the spots have gone down and I no longer have that red area on my chin. I use it twice a day and one bottle lasts me almost two months. I don't know if it's magic or simply that it's gentle, but it works for me."
+  },
+  "es056": {
+   "title_en": "Happy skin 😊",
+   "body_en": "It leaves my face soft and fresh, like straight out of a good shower 😊 I no longer have that pulling feeling after washing. I use it at night and in the morning."
+  },
+  "es057": {
+   "title_en": "Very good find",
+   "body_en": "Light, doesn't smell odd and hasn't stained my clothes. I carry it in my bag and use it when I go out for walks. My combination skin handles it really well."
+  },
+  "es058": {
+   "title_en": "Gentle cleanser",
+   "body_en": "It's a very gentle cleanser that doesn't leave the skin tight. I recommend it if you have sensitive skin like mine. It removes my light make-up without problems, and for eye make-up I use something else."
+  },
+  "es059": {
+   "title_en": "Essential in my day",
+   "body_en": "This sunscreen is one of the best I've tried: it doesn't sting, doesn't smell of coconut and doesn't make me shine. I've used it every morning for months and my skin is more even."
+  },
+  "es060": {
+   "title_en": "Works great",
+   "body_en": "Little bottle, huge result"
+  },
+  "es061": {
+   "title_en": "Really good cleanser",
+   "body_en": "I bought this cleanser because the one I used before dried me out. With this one it doesn't happen and my skin feels like new. You can tell it's gentle, no strong perfumes. I'll buy it again."
+  },
+  "es062": {
+   "title_en": "Soft and lovely 💛",
+   "body_en": "Delicious texture, melts into the skin and the scent is very discreet 💛 My hands, which suffer in winter, appreciate it too. One of those purchases you don't regret."
+  },
+  "es063": {
+   "title_en": "I love it!!",
+   "body_en": "I love it, I love it!!"
+  },
+  "es064": {
+   "title_en": "Skin like new",
+   "body_en": "Since I've been using it daily, my skin no longer flakes on the cheeks. The texture is pleasant and it leaves no greasy layer. Trying it was a good decision."
+  },
+  "es065": {
+   "title_en": "Very happy",
+   "body_en": "I'm on my third jar and I'll keep buying it"
+  },
+  "es066": {
+   "title_en": "Almost perfect",
+   "body_en": "It works very well and is easy to carry around. I'm taking off one star because it takes a little while to dry at first, but then it's great. A good option for every day."
+  },
+  "es067": {
+   "title_en": "Good, though small",
+   "body_en": "The skin feels lovely and the smell is mild. But the jar seems small for the price, and it runs out quickly for me. I'll buy it again, hoping they offer a bigger size."
+  },
+  "es068": {
+   "title_en": "Good cream, small jar",
+   "body_en": "This cream is wonderful, it leaves my face soft and without shine. What I don't like is the size of the jar, which seems small to me. Otherwise, nothing to say."
+  },
+  "es069": {
+   "title_en": "Very pleasant",
+   "body_en": "I use it in the shower and my skin feels soft and relaxed when I get out. It doesn't lather much but I don't mind. You can tell it has nothing harsh in it."
+  },
+  "es070": {
+   "title_en": "My skin appreciates it",
+   "body_en": "I have very dry skin and finally something lasts me all day. The texture is buttery but it absorbs, and it doesn't leave my face sticky. I recommend it with my eyes closed."
+  },
+  "es071": {
+   "title_en": "Great cream",
+   "body_en": "A cream you notice from day one"
+  },
+  "es072": {
+   "title_en": "Luxury texture",
+   "body_en": "For me the best thing is the texture, it's almost like a mousse. It spreads on its own and the finish is even. I use it at night and in the morning my skin looks like I've slept ten hours."
+  },
+  "es073": {
+   "title_en": "Gorgeous cream 😍",
+   "body_en": "I bought this cream out of curiosity and it's already my favourite 😍 It absorbs quickly and stays soft all day. My husband uses it too, and he used to hate creams."
+  },
+  "es074": {
+   "title_en": "Perfect for my skin",
+   "body_en": "My skin is sensitive and reactive, and with this I haven't had any discomfort. I've been using it for a couple of months and my skin has better colour. Not one new spot."
+  },
+  "es075": {
+   "title_en": "A serum that works",
+   "body_en": "I liked this serum from the first week. It absorbs quickly, leaves nothing sticky and my skin looks more rested. I use it at night before sleeping."
+  },
+  "es076": {
+   "title_en": "Good, weak smell 🙂",
+   "body_en": "I like how it leaves my skin 🙂 but I'm not sure about the smell, it's a bit like an old lady's soap. Even so I'll keep using it because it works."
+  },
+  "es077": {
+   "title_en": "Works, but",
+   "body_en": "It's going well and my skin looks more radiant, but it took almost a month to notice and I think the bottle doesn't go very far. A good product, though not perfect."
+  },
+  "es078": {
+   "title_en": "My skin glows",
+   "body_en": "I notice it in photos: more even skin with a healthy glow. My friends asked me if I'd had something done. I only use a few drops in the morning."
+  },
+  "es079": {
+   "title_en": "Essential!",
+   "body_en": "This sunscreen is a great find! It leaves no white marks and doesn't feel heavy! I use it every day and my skin hasn't been irritated at all!"
+  },
+  "es080": {
+   "title_en": "Good product, a bit greasy",
+   "body_en": "It works well and protects, but on hot days it leaves my skin a bit shiny by mid-afternoon. Nothing serious. I fix it with a bit of loose powder."
+  },
+  "es081": {
+   "title_en": "You can see the change",
+   "body_en": "After a month of use, the spots on my cheek are lighter and my skin feels firm. I put it on with my face freshly washed, before my night routine."
+  },
+  "es082": {
+   "title_en": "My cream, so good!",
+   "body_en": "I love this cream, although the smell is a little sweet for my taste. The skin feels soft and supple, and it doesn't shine. Just that, everything else is perfect."
+  },
+  "es083": {
+   "title_en": "Very practical",
+   "body_en": "The dropper is handy and I use just what I need. I use it in the morning before putting on make-up and the make-up sits much better. I'm really delighted, honestly."
+  },
+  "es084": {
+   "title_en": "I tried everything",
+   "body_en": "I'm one of those people who has spent years looking for something that doesn't leave my face shiny or white. I've tried pharmacy brands, perfumery brands, everything. This one convinced me from the first day: it spreads with very little, dries quickly and doesn't give me spots. In summer I reapply and in winter once is enough. My daughter, who has very fair skin and burns straight away, uses it too and hasn't had a single burn this year. I carry it in the car, in my bag and in my gym backpack. It's a convenient size and lasts a long time. Highly recommended for the whole family."
+  },
+  "es085": {
+   "title_en": "Doesn't convince me",
+   "body_en": "This sunscreen leaves too much white tone on my skin"
+  },
+  "es086": {
+   "title_en": "Comfortable and discreet",
+   "body_en": "I use it daily and I barely notice it. No shine or stickiness, and it lasted all day at the office. It hasn't given me any spots."
+  },
+  "es087": {
+   "title_en": "A classic in my house",
+   "body_en": "My grandmother used something similar and honestly it reminds me of that. It's a dense, comforting texture, with no artificial perfumes. I use it on face, neck and hands, and my skin has no complaints. Winters here are harsh and I always end up with skin like sandpaper, but with this I get by. I've tried others from the pharmacy and the supermarket, and although one comes close, I like this one more for how it absorbs. It's not cheap, but it doesn't seem excessive either if you use it sparingly. There's not much left in my jar and I have a spare in the drawer."
+  },
+  "es088": {
+   "title_en": "Simply good",
+   "body_en": "There's not much of a secret: it absorbs quickly, smells of little and leaves the skin comfortable. I use it in the morning before work and that's it."
+  },
+  "es089": {
+   "title_en": "Good for little",
+   "body_en": "It's not cheap, but it goes a long way"
+  },
+  "es090": {
+   "title_en": "I loved it",
+   "body_en": "The skin feels soft and rested. It rinses off effortlessly, doesn't dry out and smells of very little. I've been using it for six weeks with no problems."
+  },
+  "es091": {
+   "title_en": "Really gentle",
+   "body_en": "My skin is the kind that goes red at anything, and with this not a flush. It makes a light lather and feels fresh. A very good buy."
+  },
+  "es092": {
+   "title_en": "I take it everywhere",
+   "body_en": "Small tube, big result. It doesn't leave my face white, it spreads easily and I put it on without thinking. I always carry it in my bag."
+  },
+  "es093": {
+   "title_en": "Good, but it smells",
+   "body_en": "It does its job and is comfortable, although the smell is strong at first. Then it goes away. For my skin it's a very good option, apart from that detail."
+  },
+  "es094": {
+   "title_en": "Good, not excellent",
+   "body_en": "My skin is a bit better, but I expected more results in four weeks. It's gentle and doesn't sting. I'll keep using it to see if it improves."
+  },
+  "es095": {
+   "title_en": "So lovely! 💕",
+   "body_en": "What a lovely thing this is!! 💕 It smells delicious and leaves my skin so soft! I use it at night and in the morning I feel brand new!"
+  },
+  "es096": {
+   "title_en": "My favourite serum 💧",
+   "body_en": "This serum is one of the best I've used 💧 It absorbs in seconds and leaves the skin soft with a really nice glow. I use it morning and night."
+  },
+  "es097": {
+   "title_en": "Good sunscreen",
+   "body_en": "A good sunscreen for everyday: light, no strong smell and doesn't leave the skin sticky. I use it to cycle to work and it hasn't given me any trouble."
+  },
+  "es098": {
+   "title_en": "Great",
+   "body_en": "Soft texture and comfortable skin all day"
+  },
+  "es099": {
+   "title_en": "I'm in love!",
+   "body_en": "I'm in love with this product! Two drops in the morning and my skin looks fresh all day. Not a single irritation, not a single spot! I'll buy again!"
+  },
+  "es100": {
+   "title_en": "Excellent cleanser",
+   "body_en": "This cleanser is perfect!! It removes everything, makes a gentle lather and doesn't dry out the skin. My face is calmer and without shine! Highly recommended!"
+  },
+  "es101": {
+   "title_en": "You can't tell",
+   "body_en": "The best thing is you can't tell I'm wearing it. My skin breathes and I don't get shine in the afternoon. I bought it two months ago and I'm already on my second tube."
+  },
+  "es102": {
+   "title_en": "My morning trick",
+   "body_en": "I put a few drops on before putting on make-up and the foundation sits much better. My combination skin is more balanced and less dull. For me, a win."
+  },
+  "es103": {
+   "title_en": "A little goes a long way",
+   "body_en": "The bottle looks small, but two drops are enough for my whole face. More radiant skin in two weeks and no spots. I liked it a lot."
+  },
+  "es104": {
+   "title_en": "I always repeat it!",
+   "body_en": "What a pleasure of a product! It spreads easily, doesn't leave the face white and doesn't sting my eyes. It's the third one I've bought and I think I won't switch anymore! Thank you!"
+  },
+  "es105": {
+   "title_en": "What skin!",
+   "body_en": "My skin is radiant!! I've been using this every night for a month and the dark circles on my face look less dull! Highly recommended!"
+  },
+  "es106": {
+   "title_en": "Highly recommended",
+   "body_en": "It absorbs very well and my skin looks more even. I give it four stars because it takes a little while to show, but then it does. I'll buy it again."
+  },
+  "es107": {
+   "title_en": "Good, with buts",
+   "body_en": "I really like how it leaves my skin! Soft, no shine and comfortable all day. But I have two things to say. The first is that the smell seems a bit strong the first few times, although you get used to it. The second, that the jar comes so full that the lid gets dirty every time I open it and product is wasted. I use it at night, sometimes in the morning too. My 38-year-old skin is more supple and less marked on the cheeks. I tend to try different things, but I'll buy this one again. I hope they improve the packaging because what's inside is very good! Even so, I recommend it!"
+  },
+  "es108": {
+   "title_en": "The best sunscreen",
+   "body_en": "I use it in the city every day and I've stopped getting spots. It's a very pleasant sunscreen: it smells of nothing, absorbs quickly and doesn't shine. I'll always buy it."
+  },
+  "es109": {
+   "title_en": "Good cleanser",
+   "body_en": "A good cleanser for everyday. I give it four stars because I'd like it to lather a bit more, but it rinses off easily and leaves the skin soft."
+  },
+  "es110": {
+   "title_en": "Perfect",
+   "body_en": "Leaves no marks or shine, I love it"
+  },
+  "es111": {
+   "title_en": "Gentle and effective",
+   "body_en": "It removes my make-up without rubbing and rinses off quickly. My skin feels comfortable and I don't have to put anything on straight away. A product with which I had no bad surprises."
+  },
+  "es112": {
+   "title_en": "Good but runs out",
+   "body_en": "I like how it leaves my skin and it smells nice, but the bottle lasts me less than I expected because a lot of product comes out at once. I'll keep buying it anyway."
+  },
+  "es113": {
+   "title_en": "Needs a big size",
+   "body_en": "I think it works great. The skin feels soft, with no tightness and no spots. What I miss is a bigger bottle, or a refill, because I use it twice a day and the bottle runs out in a month. With the amount of plastic we throw away, a refill would be ideal, and it would surely work out cheaper in the long run. I'd also put a wider pump on it, because the current nozzle sometimes clogs with dried product, though it doesn't break or anything. It's just a suggestion, the product itself is very good and I'll buy it again. My flatmate uses it too and is just as happy as I am."
+  },
+  "es114": {
+   "title_en": "Great cream",
+   "body_en": "I'm in love with this cream"
+  },
+  "es115": {
+   "title_en": "I like it a lot",
+   "body_en": "This cleanser is my new favourite. It's very gentle, I use it morning and night and my skin doesn't get irritated. One bottle has lasted me two months."
+  },
+  "es116": {
+   "title_en": "Total softness",
+   "body_en": "Lovely texture, very faint smell and soft skin as soon as I put it on. I use it at night, and the next morning my face looks rested. Finally one that doesn't give me spots."
+  },
+  "es117": {
+   "title_en": "For my dry skin",
+   "body_en": "I have very dry skin and with this I feel comfortable all day. It doesn't have a strong smell or leave the face oily. I recommend it especially for winter."
+  },
+  "es118": {
+   "title_en": "Light and discreet",
+   "body_en": "I like that it's so light and leaves no film. I use it every morning before going out and it has never irritated my skin. I've already bought it for my partner too."
+  },
+  "es119": {
+   "title_en": "Texture and quality",
+   "body_en": "This cream has a lovely texture, not too thick or too runny. I apply it at night and in the morning my skin is smooth and comfortable. You can tell it's good quality."
+  },
+  "es120": {
+   "title_en": "It changed my skin",
+   "body_en": "Two months ago my face was dull with rough patches. Now, soft and with colour. I don't know what's in it, but it works for me. I'll stick with it."
+  },
+  "es121": {
+   "title_en": "A luxury ✨",
+   "body_en": "One little drop and done ✨ The skin has a healthy glow, without feeling sticky. I use it after washing my face and before putting on make-up. I'm delighted with the result."
+  },
+  "es122": {
+   "title_en": "Good serum",
+   "body_en": "A very decent serum: light texture, quick to absorb and no smell. I give it four stars because I haven't seen spectacular changes, but my skin is more comfortable."
+  },
+  "es123": {
+   "title_en": "Very good, but pricey!",
+   "body_en": "I love how soft it leaves my skin! But you have to admit the jar is small and runs out soon! I hope they come in bigger amounts!"
+  },
+  "es124": {
+   "title_en": "Comfortable and effective!",
+   "body_en": "I love how comfortable it is! It doesn't leave my face white and I hardly feel it! I recommend it to my whole family!"
+  },
+  "es125": {
+   "title_en": "Didn't notice anything",
+   "body_en": "I used it for a whole month and saw no difference in my skin. It didn't irritate me or do anything bad, but it didn't do anything good either. I expected more for the price."
+  },
+  "es126": {
+   "title_en": "Not for me",
+   "body_en": "It's gentle and didn't give me problems, but after four weeks my spots are the same. Maybe it doesn't suit my skin type. No complaint about the product, it just didn't work for me."
+  },
+  "es127": {
+   "title_en": "A perfect cleanser!",
+   "body_en": "What a good cleanser! It leaves the skin soft and fresh! I only have one but: the bottle is slippery with wet hands and I've dropped it a couple of times! Even so I recommend it!"
+  },
+  "es128": {
+   "title_en": "My sunscreen",
+   "body_en": "My everyday sunscreen for a year now. It doesn't give me spots, you don't notice it and my skin doesn't burn even in summer. Little else to add."
+  },
+  "es129": {
+   "title_en": "Happy skin!",
+   "body_en": "My skin is happy! It absorbs quickly and leaves it so soft! Finally one that doesn't irritate my face!"
+  },
+  "es130": {
+   "title_en": "Very good cream",
+   "body_en": "The cream works very well and the skin feels soft, but the smell is a bit sweet for my taste. It's not something that bothers me much, I just notice it. I'll buy again."
+  },
+  "es131": {
+   "title_en": "Easy to use",
+   "body_en": "This sunscreen absorbs quickly and leaves no white marks. I've used it for three months and my freckles have stayed the same, no new spots. Very happy."
+  },
+  "es132": {
+   "title_en": "Really great",
+   "body_en": "Light, fresh and leaves no trace"
+  },
+  "es133": {
+   "title_en": "Better than others",
+   "body_en": "I've spent a lot on other brands and I like this one more. Soft, discreet smell and you can tell it lasts once on. I have normal skin and it suits it well."
+  },
+  "es134": {
+   "title_en": "Cream for all year",
+   "body_en": "This cream works for me in winter and in summer, I only change the amount. It isn't greasy and doesn't block my pores. I bought it to try and I already have the second one."
+  },
+  "es135": {
+   "title_en": "This really works!",
+   "body_en": "After trying so much, this really works! Softer skin, less visible pores and a lovely glow! Highly recommended!"
+  },
+  "es136": {
+   "title_en": "Good, but the scent",
+   "body_en": "I like how soft it leaves my skin! But the scent seems too intense to put on my face! I wish there were a fragrance-free version!"
+  },
+  "es137": {
+   "title_en": "My favourite serum",
+   "body_en": "This serum is not like others: light texture, quick and not sticky. I use it in the morning and it has improved the little acne marks I had left."
+  },
+  "es138": {
+   "title_en": "I love it",
+   "body_en": "No shine, no white, perfect for the skin"
+  },
+  "es139": {
+   "title_en": "A good serum",
+   "body_en": "I bought this serum on my sister's recommendation and I don't regret it. Two drops at night and my skin wakes up fresher. It lasts quite a while."
+  },
+  "es140": {
+   "title_en": "Easy and quick",
+   "body_en": "Spreads in a second, great"
+  },
+  "es141": {
+   "title_en": "Good moisturising",
+   "body_en": "This cream leaves my skin comfortable all day. It isn't sticky, absorbs quickly and hardly smells. I use it at night and in the daytime and it hasn't given me any problem."
+  },
+  "es142": {
+   "title_en": "Incredible texture",
+   "body_en": "The first thing I notice is the texture: soft, neither greasy nor runny. The skin stays smooth and without shine. It also lasts quite a while, so it's worth it."
+  },
+  "es143": {
+   "title_en": "Four jars later 💛",
+   "body_en": "I'm not usually one to write reviews, but this deserves it. I'm on my fourth jar in a row and I haven't had any problem. My skin is dry and sensitive, with a tendency to flake on the cheeks and around the nose, and before I had to put on two or three layers of things to feel comfortable. Now with a thin layer at night I wake up fine, and in the morning I just put on a little more on the areas that need it. The smell is very mild and the texture is pleasant, not at all sticky. I've recommended it to my mother, two friends and my work colleague, and they're all happy 💛 My only request is that they keep making it the same."
+  },
+  "es144": {
+   "title_en": "Really gentle",
+   "body_en": "It's very gentle and leaves a feeling of freshness. It rinses well and leaves no residue. I use it morning and night, and my skin is much calmer."
+  },
+  "es145": {
+   "title_en": "This cream, a must",
+   "body_en": "This cream is my must-have"
+  },
+  "es146": {
+   "title_en": "Zero reactions!",
+   "body_en": "I have very sensitive skin and this hasn't given me a single redness or itch! No spots, no tightness, nothing! I've been using it for a month and I'm delighted!"
+  },
+  "es147": {
+   "title_en": "My skin says thanks 🌸",
+   "body_en": "I put it on every night and my skin says thanks 🌸 It's very gentle and doesn't have that chemical smell others have. I already recommended it to my sister."
+  },
+  "es148": {
+   "title_en": "Good but slow",
+   "body_en": "I have to say it takes longer to absorb than I'd like, especially in the morning when I'm in a hurry. Apart from that, it leaves the skin great. I'll keep using it at night."
+  },
+  "es149": {
+   "title_en": "Luxury texture!",
+   "body_en": "What a marvel of a texture! The skin stays soft and comfortable all day! And it smells of very little, perfect for me!"
+  },
+  "es150": {
+   "title_en": "Very good",
+   "body_en": "It has given me very good results on my face and neck. The skin is firmer and softer. I recommend it if you want something simple, without complications."
+  },
+  "es151": {
+   "title_en": "I loved it!",
+   "body_en": "What softness! It absorbs quickly and leaves no shine! My skin is much more comfortable since I started using it every night! Repeat purchase!"
+  },
+  "es152": {
+   "title_en": "What I was looking for",
+   "body_en": "I'd been looking for something simple for a while, without a thousand odd ingredients or strong smells. This delivers: pleasant texture, quick absorption and rested skin in the morning."
+  },
+  "es153": {
+   "title_en": "Instant freshness",
+   "body_en": "It feels fresh and the lather is gentle. I use it when I come back from the gym and it takes the sweat and tiredness off my face. Afterwards my skin doesn't pull at all."
+  },
+  "es154": {
+   "title_en": "Perfect for the day!",
+   "body_en": "I love it so much! It's light and doesn't weigh on the skin, and best of all it doesn't shine! I use it daily to go to university and my skin is perfect!"
+  },
+  "es155": {
+   "title_en": "Almost perfect!",
+   "body_en": "A very good product, the skin feels protected and comfortable! I only have one but: it takes a while to absorb and feels a bit sticky at first! But I'll buy it again!"
+  },
+  "es156": {
+   "title_en": "Good, could be better",
+   "body_en": "I like it, it leaves the skin soft and fresh. I miss a bit more lather, and the bottle slips in the shower. Even so, it does its job very well."
+  },
+  "es157": {
+   "title_en": "Good, but pricey",
+   "body_en": "I think it's good and the skin feels soft, although the price for the amount seems a bit high. If there were a bigger jar I'd buy it more often."
+  },
+  "es158": {
+   "title_en": "Calm skin",
+   "body_en": "I use it at night and my skin wakes up calm, with no redness. It's gentle, lightly scented and leaves a pleasant feeling. I'll recommend it to my friends."
+  },
+  "es159": {
+   "title_en": "Pleasantly surprised",
+   "body_en": "I didn't expect much because I'd already tried everything, but this one convinced me. Gentle, no strong perfume, and my combination skin feels balanced. I'm already on my third bottle."
+  },
+  "es160": {
+   "title_en": "Almost perfect!",
+   "body_en": "I love how it leaves my skin! Soft and comfortable! But the smell is a bit strong for me, although it goes away quickly! Even so, I'll buy again!"
+  },
+  "es161": {
+   "title_en": "My ideal cream",
+   "body_en": "This cream has just the right amount of everything: not too thick, not greasy and doesn't smell strong. You can tell it looks after the skin without leaving a layer. I use it day and night."
+  },
+  "es162": {
+   "title_en": "After so much searching",
+   "body_en": "I'm someone with very delicate skin and my relationship with creams has always been complicated: either they stung, or they gave me spots, or they simply did nothing. I bought this cream sort of by chance, because a friend gave me hers in a trial jar, and I liked it so much I ordered a whole one. It has a buttery but not heavy texture, it spreads well with the fingertips and you barely notice the smell. I use it at night, after washing my face, and in the morning my skin is softer and without those red patches I used to get. It doesn't make me shiny either, which I appreciate because my T-zone is a bit oily. I've been using it for six weeks and I'm very happy. I've already ordered the second jar, and there will surely be a third."
+  },
+  "es163": {
+   "title_en": "Good facial cleanser",
+   "body_en": "This cleanser is gentle and effective at the same time. It removes my make-up and the day's protection without leaving my skin tight. I rinse it off quickly and it smells of very little."
+  },
+  "es164": {
+   "title_en": "Very good option",
+   "body_en": "If you're looking for something without complications, this is it. Soft skin from the first day, no spots or redness. My normal-to-dry skin appreciates it a lot."
+  },
+  "es165": {
+   "title_en": "Gentle sunscreen",
+   "body_en": "It's a very gentle sunscreen on my skin, without that thick texture of others. I stop noticing it in a couple of minutes and it holds up well through the day. Very happy with this purchase."
+  },
+  "es166": {
+   "title_en": "I love what it does",
+   "body_en": "My skin is much softer and suppler than before. It absorbs quickly, leaves nothing sticky and I can put make-up on right away. For me it's perfect."
+  },
+  "es167": {
+   "title_en": "I like it a lot",
+   "body_en": "Light texture and visible result"
+  },
+  "es168": {
+   "title_en": "My usual cleanser",
+   "body_en": "I'm already on my fourth bottle of this cleanser. It's gentle, rinses off well, and my skin doesn't suffer even when the seasons change. I recommend it to everyone I know."
+  },
+  "es169": {
+   "title_en": "Very good product",
+   "body_en": "It makes a pleasant lather and leaves the skin soft. I take off a star because the bottle takes a long time to release product. Otherwise perfect for daily use."
+  },
+  "es170": {
+   "title_en": "A cream I trust",
+   "body_en": "This is my third time buying this cream and it's as good as the first. The texture, the smell and the feel on the skin haven't changed. For me that's worth a lot."
+  },
+  "es171": {
+   "title_en": "Sensational!",
+   "body_en": "It's great, really! It absorbs super fast and the skin feels like silk! I'm very happy with the purchase!"
+  },
+  "es172": {
+   "title_en": "Good, watch the lid",
+   "body_en": "I like how it leaves my skin and how gentle it is. It's just that the lid closes a bit tight and sometimes I struggle to open it with wet hands. Nothing serious, the product is great."
+  },
+  "es173": {
+   "title_en": "A spectacular serum!",
+   "body_en": "This serum has me fascinated! My skin looks more even and the glow is natural! I use it morning and night and it hasn't caused me any problem!"
+  },
+  "es174": {
+   "title_en": "What a cream! 😍",
+   "body_en": "This cream is my favourite!! 😍 Soft, light and it smells of very little! My skin is super comfortable all day! I recommend it so much!"
+  },
+  "es175": {
+   "title_en": "I love it",
+   "body_en": "More radiant skin in just a few days"
+  },
+  "es176": {
+   "title_en": "Great",
+   "body_en": "Soft, fresh skin 🙌"
+  },
+  "es177": {
+   "title_en": "Very pleasant",
+   "body_en": "The texture is silky and the lather gentle. I like that it smells of nothing and that my skin doesn't stay tight. I'd recommend it to anyone with sensitive skin."
+  },
+  "es178": {
+   "title_en": "No scares",
+   "body_en": "My skin is sensitive and I'm always afraid to try new things, but this hasn't caused me any itching, redness or spots. It absorbs well and my face feels comfortable. Very happy."
+  },
+  "es179": {
+   "title_en": "Simple and good",
+   "body_en": "It does what it has to: spreads well, doesn't stick and doesn't irritate. I use it daily and my skin is better than last year. I ask for nothing more."
+  },
+  "es180": {
+   "title_en": "Recommended cream",
+   "body_en": "This cream smells of very little and leaves the skin as if I weren't wearing anything. I like that. I bought it for winter and it has already convinced me."
+  },
+  "es181": {
+   "title_en": "Fantastic cream",
+   "body_en": "A very good cream, I recommend it"
+  },
+  "es182": {
+   "title_en": "A staple",
+   "body_en": "It's already part of my routine, like brushing my teeth. Light, no strong smell and no irritation. My mother uses it too and she's as happy as I am."
+  },
+  "es183": {
+   "title_en": "My skin glows",
+   "body_en": "Since I've been using it in the morning, my skin looks more even and younger. It absorbs quickly, has no smell and the bottle lasts a good while. I'm delighted."
+  },
+  "es184": {
+   "title_en": "Good, but little",
+   "body_en": "I like how it leaves my face, soft and without shine. What I don't like is that the jar lasts very little for what it costs. Even so, I'll buy it again."
+  },
+  "es185": {
+   "title_en": "Good, strong smell",
+   "body_en": "Very good, but the smell is intense"
+  },
+  "es186": {
+   "title_en": "Very good except the smell",
+   "body_en": "The skin looks great, soft and radiant. The only thing that doesn't convince me is the smell, which reminds me of something medicinal. Luckily it goes away after a few minutes."
+  },
+  "es187": {
+   "title_en": "Very gentle",
+   "body_en": "Gentle, fresh and it goes a long way"
+  },
+  "es188": {
+   "title_en": "A great cleanser",
+   "body_en": "This cleanser is very gentle. After using it my face doesn't feel tight and my pores look cleaner. I use it once a day and it lasts me a long time."
+  },
+  "es189": {
+   "title_en": "Skin like silk",
+   "body_en": "It's hard to find something my very sensitive skin likes. This has left my face soft, without redness and without that shine that bothers me. I'll keep buying it."
+  },
+  "es190": {
+   "title_en": "Excellent cream",
+   "body_en": "An excellent cream for daily use. It's light, leaves no marks and the skin stays soft. My fifteen-year-old daughter uses it too and it works well for her."
+  },
+  "es191": {
+   "title_en": "Better than what I spent",
+   "body_en": "Until a few months ago I used to spend quite a lot on a perfumery brand that I'd rather not name, and I always had the feeling it wasn't all that. One day I saw this, tried it, and realised I didn't need to pay more. It has a rich but light texture, an almost non-existent fragrance and quick absorption. My skin, which goes very red in the cold, now holds up much better. I use it at night and in the morning, and on the windiest days I put on an extra layer. My partner, who said looking after your skin was nonsense, now asks me for it on the quiet. It runs out fast if two people use it, so we buy two at a time. I have no serious complaints."
+  },
+  "es192": {
+   "title_en": "It did nothing for me",
+   "body_en": "I used it for five weeks without missing a day, and my skin is the same. It didn't irritate me or bother me, I just didn't notice any change. Maybe my skin isn't the type it works for."
+  },
+  "es193": {
+   "title_en": "Super fresh! 😍",
+   "body_en": "I love it!! 😍 It rinses off in a second and my face feels fresh and soft! It's the best I've tried for this price!"
+  },
+  "es194": {
+   "title_en": "Very comfortable",
+   "body_en": "I mainly use it to go to work. It's light and doesn't stain clothes, and I haven't noticed any problem on my skin. I appreciate that because I tend to react to almost everything."
+  },
+  "es195": {
+   "title_en": "Radiant skin",
+   "body_en": "With a few drops my skin is more radiant and the little lines less marked. It's light, odourless, and you can tell it goes a long way. I'll definitely buy it again."
+  },
+  "es196": {
+   "title_en": "Serum from my routine",
+   "body_en": "This serum is one of the best I've used for my skin. It absorbs in no time, isn't sticky and my skin looks more rested. I like putting it on before the moisturiser."
+  },
+  "es197": {
+   "title_en": "Good, a bit drying",
+   "body_en": "I like how it leaves my skin, although sometimes my face feels a bit dry on the coldest days. With something else on top afterwards it's perfect. Good price."
+  },
+  "es198": {
+   "title_en": "Good, but tight on price",
+   "body_en": "I really like how it works and how it smells. That said, the price seems a bit high for such a small jar, especially if you use it twice a day."
+  },
+  "es199": {
+   "title_en": "Very happy",
+   "body_en": "After trying many, this is the one that stays. It doesn't burn me, doesn't leave me sticky and I can go about the whole day with peace of mind. I recommend it."
+  },
+  "es200": {
+   "title_en": "Great for my skin!",
+   "body_en": "I loved it! It absorbs quickly and doesn't leave the skin white! My skin is fine and I haven't noticed any itching or shine!"
+  },
+  "es201": {
+   "title_en": "Not a complaint",
+   "body_en": "I tried it because of a discount and now I pay full price. My skin is softer and the smell is pleasant. Simple, it works and has nothing weird in it."
+  },
+  "es202": {
+   "title_en": "My night cream",
+   "body_en": "My night cream for half a year now. Rich texture without being heavy, it absorbs in a few minutes and in the morning my skin looks rested. I won't switch."
+  },
+  "es203": {
+   "title_en": "Excellent cream",
+   "body_en": "Excellent cream, soft and comfortable skin"
+  },
+  "es204": {
+   "title_en": "Four months of use",
+   "body_en": "I'm writing this review because I've been using this cleanser for four months now and I want to be fair. I have combination skin, with an oily T-zone and dry cheeks, and for years it's been hard to find something that keeps both parts happy. With strong soaps I'd end up tight, and with very mild ones I'd still have shine. This one is in a really good middle ground: light lather, quick rinse, none of that film others leave and no heavy perfumes. I use it at night, after a long day, and in the morning just water. My spots have been going down and my skin is more even. The packaging is practical and hasn't clogged once. I recommend it to anyone with tricky skin like mine."
+  },
+  "es205": {
+   "title_en": "Good serum",
+   "body_en": "This serum has improved the look of my skin in a few weeks. It absorbs quickly and leaves nothing sticky. I use it morning and night and the bottle lasts far longer than I thought."
+  },
+  "es206": {
+   "title_en": "Gentle cleanser!",
+   "body_en": "I love this cleanser! It hasn't caused me a single itch, spot or dryness, and my skin is very reactive! I use it every day and I'm delighted!"
+  },
+  "es207": {
+   "title_en": "Brilliant",
+   "body_en": "My skin feels comfortable and protected. It isn't heavy and doesn't shine, which is what I value most. My friends ask me what I use."
+  },
+  "es208": {
+   "title_en": "Going very well",
+   "body_en": "Two weeks in and I notice my skin is more even. Light texture, easy to use, no smell. I'm happy."
+  },
+  "es209": {
+   "title_en": "Very happy 🙂",
+   "body_en": "Soft texture that spreads effortlessly 🙂 My hands and face feel comfortable, with no greasy feeling. I gave it to a friend and she loved it too."
+  },
+  "es210": {
+   "title_en": "Rested skin",
+   "body_en": "I use it at night and I notice my skin is more rested. It's gentle and rinses off very easily. Six weeks in and I don't have a single complaint."
+  },
+  "es211": {
+   "title_en": "I love this cleanser!",
+   "body_en": "This cleanser is gentle, fresh and doesn't dry out! The lather is creamy and it rinses off very quickly! A win!"
+  },
+  "es212": {
+   "title_en": "Too thick for me",
+   "body_en": "The cream is good, but the texture is too thick for me and feels heavy on the face, especially in summer. In winter maybe I'll like it more. I'd like something more fluid."
+  },
+  "es213": {
+   "title_en": "Good cream",
+   "body_en": "It's a good cream, leaves the skin soft and smells nice. I take off a star because it took longer to absorb than I expected. Even so, I recommend it."
+  },
+  "es214": {
+   "title_en": "You see the difference",
+   "body_en": "My skin had lost suppleness with age and with this it has recovered in a few weeks. It's rich and doesn't weigh down. My mother uses it too and she's thrilled."
+  },
+  "es215": {
+   "title_en": "What softness!",
+   "body_en": "What softness! It absorbs quickly and leaves me no shine at all! I'd buy it a thousand times over!"
+  },
+  "es216": {
+   "title_en": "Easy to recommend",
+   "body_en": "A very pleasant cleanser: light, gentle and with a nice lather. After using it my skin feels fresh and supple. I recommend it to anyone looking for something uncomplicated."
+  },
+  "es217": {
+   "title_en": "I love it!!! 😍",
+   "body_en": "I love it!!! 😍"
+  },
+  "es218": {
+   "title_en": "My daily cleanser",
+   "body_en": "I've used this cleanser for a month and my skin is less oily. It doesn't dry me out or leave me tight. It rinses very well and smells clean, without being perfumed."
+  },
+  "es219": {
+   "title_en": "I don't even notice it",
+   "body_en": "It's so light I don't even notice I'm wearing it. It leaves no white trace and holds up well all day. Perfect for going to work and for going out."
+  },
+  "es220": {
+   "title_en": "A marvel",
+   "body_en": "Finally something that doesn't just sit on the surface of the skin. It really absorbs, leaves the face comfortable and without shine. I'm very happy and I'll buy it again."
+  },
+  "es221": {
+   "title_en": "Reliable sunscreen",
+   "body_en": "A no-fuss sunscreen: no strong smell, no marks and quick to apply. I've used it for six months, and I've never burnt or had spots."
+  },
+  "es222": {
+   "title_en": "Really good buy!",
+   "body_en": "I like it a lot! Gentle, doesn't leave the skin tight, and you can tell it's good quality! I take off a star only because the bottle is a bit awkward!"
+  },
+  "es223": {
+   "title_en": "Very good value",
+   "body_en": "Good balance between what it costs and what it offers. The skin feels soft and comfortable, with very little smell. I use it morning and night, and the jar lasts more than two months."
+  },
+  "es224": {
+   "title_en": "I recommend it",
+   "body_en": "My skin has improved a lot in a month. It absorbs quickly and leaves no sticky layer. The bottle with a dropper is very handy for dosing."
+  },
+  "es225": {
+   "title_en": "Perfect cream",
+   "body_en": "A perfect cream for my skin"
+  },
+  "es226": {
+   "title_en": "Great discovery",
+   "body_en": "It makes a gentle lather and leaves the skin like new. It doesn't have a strong smell and rinses off without any problem. It's a product very well thought out for daily use."
+  },
+  "es227": {
+   "title_en": "I don't like the smell",
+   "body_en": "The smell isn't for me, too sweet"
+  },
+  "es228": {
+   "title_en": "Good but pricey",
+   "body_en": "It works well and leaves no white marks, but for what it costs I expected a bigger tube. It lasts me a little over a month with daily use. Even so I'll keep buying it."
+  },
+  "es229": {
+   "title_en": "Very complete",
+   "body_en": "Light texture, quick absorption, soft skin. It's not much more complicated than that. I use it every night and in the morning my face feels smooth and comfortable."
+  },
+  "es230": {
+   "title_en": "Excellent purchase",
+   "body_en": "I bought one to try and now I have three spares. My skin is softer and suppler and it barely smells. Very happy, really."
+  },
+  "es231": {
+   "title_en": "More light in the face",
+   "body_en": "Since I started using it at night, my skin looks more radiant in the morning. The little spots have softened a bit. It doesn't irritate and absorbs quickly."
+  },
+  "es232": {
+   "title_en": "A cream that works",
+   "body_en": "This cream left my skin soft from the first week. My skin is sensitive and it hasn't caused me any reactions. It's light and doesn't shine. Recommended for every day."
+  },
+  "es233": {
+   "title_en": "Better with a pump",
+   "body_en": "I really like how it works and how it leaves my skin. I just miss a pump bottle, because putting a finger in the jar every time doesn't seem hygienic to me. It's a suggestion, nothing more."
+  },
+  "es234": {
+   "title_en": "Almost perfect",
+   "body_en": "Great texture and soft skin, but the fragrance is a bit stronger than I like. You notice it quite a lot in the first few minutes. Everything else, ten out of ten."
+  },
+  "es235": {
+   "title_en": "My everyday cream",
+   "body_en": "This cream is very complete: spreads easily, leaves no shine and my skin stays soft all day. I've used it for three months and it has never given me any problem."
+  },
+  "es236": {
+   "title_en": "Perfect sunscreen!",
+   "body_en": "An excellent sunscreen! It spreads easily, doesn't look white and my skin is great! I recommend it so much!"
+  },
+  "es237": {
+   "title_en": "Renewed skin",
+   "body_en": "This little bottle is changing my skin. Silky texture, no smell and visible results in three weeks. I use it at night and sleep easy."
+  },
+  "es238": {
+   "title_en": "My daily sunscreen 🌞",
+   "body_en": "A sunscreen for every day 🌞 It's light, leaves no film and my combination skin handles it really well. I'll buy it again without hesitation."
+  }
+ }
+}

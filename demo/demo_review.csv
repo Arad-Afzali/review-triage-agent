@@ -1,0 +1,2 @@
+id,product_name,rating,title,body,defect_signal,refund_claim,sentiment,product_line,action
+r071,moisturising cream,1,Expired on arrival,Opened the box and checked the date on the bottom of the jar: it had expired two months before I even placed my order. I'm not going to use something that's already past its date on my face. I'd like a refund or a fresh jar please.,true,true,negative,moisturising cream,create_refund_case

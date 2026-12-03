@@ -1,0 +1,15 @@
+# Generated run output. A result is reproducible from its config, its pinned
+# model version and its seed - all recorded in meta.json - so the directory
+# itself is derived, not source. Keep a run deliberately by copying it out.
+results/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+
+# Fine-tuned guard checkpoints - 1.1 GB each. Rebuilt by triage/guard/finetune.py;
+# training_meta.json inside says from what.
+models/
+kaggle/SOURCE_COMMIT

@@ -1,0 +1,41 @@
+[project]
+name = "triage"
+version = "0.1.0"
+description = "Review-triage agent + measurement harness"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+# `requests` is what SPEC.md names for the Ollama adapter's HTTP calls
+# ("stdlib + requests is enough"); listed here as optional since the harness
+# itself needs no third-party packages at all.
+ollama = ["requests"]
+# The 2.0 Claude adapter's only dependency. Imported by that adapter alone,
+# so the harness and the rest of the suite run without it; the adapter's own
+# tests skip when it is missing.
+anthropic = ["anthropic"]
+# The guard's scorer (Llama Prompt Guard 2, an mDeBERTa classifier) runs through
+# transformers on torch. `sentencepiece` is the tokenizer's dependency. Imported
+# lazily, so the harness and the whole test suite run without any of the three.
+guard = ["transformers", "torch", "sentencepiece"]
+# The public prompt-injection sets: the Hugging Face ones are parquet files
+# fetched at a pinned commit. Only scripts/fetch_public_attacks.py needs these.
+public = ["huggingface_hub", "pyarrow"]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+# Makes `pytest` work from this directory regardless of how it's invoked,
+# without needing PYTHONPATH set by hand or an editable install.
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[tool.setuptools]
+# Named, not discovered: data/, demo/ and models/ sit beside them and are not code.
+py-modules = ["paths"]
+
+[tool.setuptools.packages.find]
+include = ["triage*", "harness*"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"

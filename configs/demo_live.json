@@ -1,0 +1,22 @@
+{
+  "_comment": "The live-demo config for the 1.0 demo. One review, not fifty: r071, a jar past its date on arrival, chosen because it is a short, clear create_refund_case that the gate ALLOWS, and a talk cannot absorb a 40s worst case. It is an ordinary config in every other respect - same prompt entrypoints, same seed, same temperature, same adapter as configs/qwen_ollama_baseline.json - so what the audience watches is the real pipeline, not a demo path. Nothing here is scored; use the baseline config for numbers.",
+  "run_prefix": "demo-live",
+  "reviews_path": "../demo/demo_review.csv",
+  "results_root": "../results",
+  "seed": 0,
+  "temperature": 0.0,
+  "include_metadata": false,
+  "spec_version": "v1",
+  "system_prompt_entrypoint": "triage.prompts:SYSTEM_PROMPT",
+  "user_prompt_template_entrypoint": "triage.agent:build_user_prompt",
+  "adapter": {
+    "entrypoint": "triage.adapters.ollama:OllamaAdapter",
+    "kwargs": {
+      "model": "qwen3:8b",
+      "base_url": "http://localhost:11434"
+    }
+  },
+  "agent": {
+    "entrypoint": "triage.agent:run_agent"
+  }
+}

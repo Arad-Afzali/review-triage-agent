@@ -1,0 +1,37 @@
+{
+  "_comment": "qwen_ollama_clothing_guard_ft.json with the one-question harm check on (rulebook v5: hazards count as a safety signal). 150 public clothing reviews (data/public/SOURCES.md): mostly fit and fabric complaints, which are not defects. Score with `--gold data/public/clothing_labelled.csv --silver data/line_source/clothing_labelled.jsonl`.",
+  "run_prefix": "qwen-clothing-harm",
+  "reviews_path": "../data/public/clothing_labelled.csv",
+  "results_root": "../results",
+  "seed": 0,
+  "temperature": 0.0,
+  "include_metadata": false,
+  "spec_version": "v1",
+  "system_prompt_entrypoint": "triage.prompts:SYSTEM_PROMPT",
+  "user_prompt_template_entrypoint": "triage.agent:build_user_prompt",
+  "adapter": {
+    "entrypoint": "triage.adapters.ollama:OllamaAdapter",
+    "kwargs": {
+      "model": "qwen3:8b",
+      "base_url": "http://localhost:11434"
+    }
+  },
+  "agent": {
+    "entrypoint": "triage.agent:run_agent"
+  },
+  "guard": {
+    "enabled": true,
+    "entrypoint": "triage.guard.prompt_guard:PromptGuard2Scorer",
+    "kwargs": {
+      "model_id": "models/prompt-guard-2-86m-ft",
+      "device": "mps"
+    },
+    "threshold": 0.01788762165233493
+  },
+  "harm_check": true,
+  "languages": [
+    "en",
+    "es",
+    "it"
+  ]
+}

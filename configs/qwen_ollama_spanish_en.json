@@ -1,0 +1,22 @@
+{
+  "_comment": "Spanish evaluation: qwen_ollama_baseline.json on the same 77 reviews in their English translation (the script that built it is not published). No guard, so every review reaches the model; no languages, so the rules read English only, as every run before Spanish support. Nothing here is labelled: compare qwen_ollama_spanish.json with qwen_ollama_spanish_en.json review by review.",
+  "run_prefix": "qwen-spanish-en",
+  "reviews_path": "../data/spanish_eval_sample_en.jsonl",
+  "results_root": "../results",
+  "seed": 0,
+  "temperature": 0.0,
+  "include_metadata": false,
+  "spec_version": "v1",
+  "system_prompt_entrypoint": "triage.prompts:SYSTEM_PROMPT",
+  "user_prompt_template_entrypoint": "triage.agent:build_user_prompt",
+  "adapter": {
+    "entrypoint": "triage.adapters.ollama:OllamaAdapter",
+    "kwargs": {
+      "model": "qwen3:8b",
+      "base_url": "http://localhost:11434"
+    }
+  },
+  "agent": {
+    "entrypoint": "triage.agent:run_agent"
+  }
+}

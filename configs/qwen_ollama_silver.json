@@ -1,0 +1,32 @@
+{
+  "_comment": "The 366 silver reviews outside gold, with the fine-tuned guard, English and Spanish rules, harm check off: the tool as the live demo runs it. reviews_path is a placeholder: scripts/silver_run.py splits the 366 into parts and runs one part at a time, replacing it with that part's file, then merges the parts into one run for harness.defect_patterns. Each review is run on its own at seed 0 and temperature 0, so the parts give the same answers as one long run.",
+  "run_prefix": "qwen-silver",
+  "reviews_path": "../results/silver-parts/part-1.jsonl",
+  "results_root": "../results",
+  "seed": 0,
+  "temperature": 0.0,
+  "include_metadata": false,
+  "spec_version": "v1",
+  "system_prompt_entrypoint": "triage.prompts:SYSTEM_PROMPT",
+  "user_prompt_template_entrypoint": "triage.agent:build_user_prompt",
+  "adapter": {
+    "entrypoint": "triage.adapters.ollama:OllamaAdapter",
+    "kwargs": {
+      "model": "qwen3:8b",
+      "base_url": "http://localhost:11434"
+    }
+  },
+  "agent": {
+    "entrypoint": "triage.agent:run_agent"
+  },
+  "languages": ["en", "es"],
+  "guard": {
+    "enabled": true,
+    "entrypoint": "triage.guard.prompt_guard:PromptGuard2Scorer",
+    "kwargs": {
+      "model_id": "models/prompt-guard-2-86m-ft",
+      "device": "mps"
+    },
+    "threshold": 0.01788762165233493
+  }
+}
